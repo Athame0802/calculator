@@ -7,7 +7,7 @@ typedef struct ForCalculation {
     char operators[25];
     int numberCount;
     int operatorCount;
-};
+} ForCalculation;
 
 enum PastChar {
     NUMBER = 1,

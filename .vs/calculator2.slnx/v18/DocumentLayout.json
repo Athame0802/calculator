@@ -1,12 +1,37 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\USB\uC5D0 \uB123\uC744 \uAC83\\calculator2\\calculator\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{184AE823-F436-442A-9EA4-311C7C623F6F}|calculator2\\calculator2.vcxproj|D:\\USB\uC5D0 \uB123\uC744 \uAC83\\calculator2\\calculator\\calculator2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{184AE823-F436-442A-9EA4-311C7C623F6F}|calculator2\\calculator2.vcxproj|solutionrelative:calculator2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "D:\\USB\uC5D0 \uB123\uC744 \uAC83\\calculator2\\calculator\\calculator2\\main.c",
+              "RelativeDocumentMoniker": "calculator2\\main.c",
+              "ToolTip": "D:\\USB\uC5D0 \uB123\uC744 \uAC83\\calculator2\\calculator\\calculator2\\main.c",
+              "RelativeToolTip": "calculator2\\main.c",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAF4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-06-23T15:40:48.3Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

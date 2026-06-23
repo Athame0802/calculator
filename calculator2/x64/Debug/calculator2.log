@@ -1,4 +1,3 @@
-﻿  main.cpp
-D:\USB에 넣을 것\calculator2\calculator\calculator2\main.cpp(5,16): warning C4091: 'typedef ': 변수를 선언하지 않으면 'ForCalculation' 왼쪽은 무시됩니다.
-D:\USB에 넣을 것\calculator2\calculator\calculator2\main.cpp(47,29): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+﻿  main.c
+D:\USB에 넣을 것\calculator2\calculator\calculator2\main.c(47,31): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
   calculator2.vcxproj -> D:\USB에 넣을 것\calculator2\calculator\x64\Debug\calculator2.exe
